@@ -33,8 +33,15 @@ Claude Code, Codex, and other CLI agents under ~/workspace
   - [How to Connect Claude Code to Telegram](https://chatcode.dev/articles/how-to-connect-claude-code-to-telegram)
   - [How to Run Claude Code From Your Phone](https://chatcode.dev/articles/run-claude-code-from-your-phone)
   - [Codex Remote vs. Chatcode](https://chatcode.dev/articles/codex-remote-vs-chatcode)
+  - [Do Agent Harnesses Still Matter for Modern LLMs? (Microsoft Freehand)](https://chatcode.dev/articles/do-agent-harnesses-matter-for-modern-llms)
+  - [Claude Code `--dangerously-skip-permissions`: Safe Setup Guide](https://chatcode.dev/articles/claude-code-dangerously-skip-permissions-safe-setup)
 - **Changelog:** [chatcode.dev/changelog](https://chatcode.dev/changelog)
 - **Issue Tracker & Feedback:** [chatcode-lab/feedback](https://github.com/chatcode-lab/feedback)
+
+## Public Protocol & Open-Source Tooling
+
+- **[chatcode-lab/chatcode-protocol](https://github.com/chatcode-lab/chatcode-protocol)** — Public JSON Schemas (`commands.json`, `events.json`, binary PTY `frames.json`), gateway architecture, and transparent security/trust model (MIT).
+- **[chatcode-lab/claude-safe-hooks](https://github.com/chatcode-lab/claude-safe-hooks)** — Zero-dependency Claude Code hardened `.claude/settings.json` presets, `PreToolUse` guardrails, `PermissionRequest` Telegram/ntfy/Slack notifier, and persistent `tmux` launcher (MIT).
 
 ## Chatcode Lab (Open-Source Projects Built Through Chatcode)
 
